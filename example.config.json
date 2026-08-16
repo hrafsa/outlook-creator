@@ -1,0 +1,10 @@
+{
+  "PROXY": true,
+  "GPT_REGISTER": true,
+  "GPT_HEADLESS": true,
+  "OUTLOOK_HEADLESS": false,
+  "EMAIL_DOMAIN": "hotmail.com",
+  "EMAIL_PREFIX": "user_",
+  "ACCOUNT_COUNT": 1,
+  "WINDOW_TASK": 1
+}

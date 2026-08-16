@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+
+config.json
+account.txt
+temporary_account.txt
+proxy.txt
+
+sessions/
+logs/
